@@ -1,0 +1,21 @@
+InvoiceItemID,InvoiceItem
+DG111,Lab work
+DG115,Lab work - culture
+DG118,Lab work - glycated hemoglobin (A1C)
+DG119,Lab work - urine glucose
+DG225,Lab - culture
+DG287,Lab - serum glucose
+DG424,EKG with interpretation
+DG532,Radiograph
+OST145,Bone setting and cast
+OST150,Cast of fracture
+OST158,Cast removal
+PRM712,Pharmacy
+REP001,Office visit
+REP139,IM injection
+REP187,Physical therapy
+REP298,Phlebotomy
+REP725,Influenza vaccine
+REP752,Respiratory therapy
+SUR001,Surgery
+SUR145,Suture removal

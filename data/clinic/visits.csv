@@ -1,0 +1,88 @@
+WalkIn,VisitID,PatientID,VisitDate,Reason,Comments
+1,1527,22522,2015-11-09,Allergies - environmental,sneezing
+1,1528,22507,2015-11-09,Diabetes mellitis Type 2 - initial diagnosis,
+0,1530,22510,2015-11-10,Seborrheic dermatitis,
+1,1535,22546,2015-11-12,Transverse fracture of left ulna,
+0,1536,22526,2015-11-17,Gastroenteritis,occasional headaches
+1,1538,22500,2015-11-17,Migraine,
+0,1539,22504,2015-11-18,Annual wellness visit,
+0,1541,22526,2015-11-24,Gastroenteritis - follow up,
+1,1542,22537,2015-11-24,Influenza ,
+1,1544,22560,2015-11-25,Influenza ,
+0,1548,22519,2015-11-30,Hypertension,"<div><font color=""#2E75B5""><strong>recent death in family;</strong></font> family is going for counseling and may require further treatment</div>"
+1,1549,22501,2015-11-30,Influenza,
+1,1550,22549,2015-12-01,Influenza ,
+0,1552,22511,2015-12-03,Annual wellness visit,no concerns
+0,1555,22520,2015-12-07,Annual wellness visit,
+0,1557,22526,2015-12-10,Annual wellness visit,"<div>some insomnia, some stress related to her job; she is asking for a referral for a counselor</div>"
+1,1560,22514,2015-12-15,Influenza,
+0,1562,22516,2015-12-22,COPD management visit,
+0,1563,22546,2016-01-04,Follow-up - cast removal,recommend physio
+0,1564,22512,2016-01-05,Annual wellness visit,no concerns
+0,1567,22519,2016-01-08,Hypertension monitoring,
+0,1569,22558,2016-01-11,COPD management visit,
+1,1570,22561,2016-01-11,Nasopharyngitis,
+1,1572,22560,2016-01-13,Acute sinusitis,
+0,1573,22511,2016-01-13,Cardiac monitoring,
+1,1575,22513,2016-01-13,Broken leg,
+0,1576,22514,2016-01-14,Hypertension monitoring,difficulty sleeping
+0,1580,22552,2016-01-15,Annual wellness visit,
+0,1583,22560,2016-01-22,Acute sinusitis follow-up,
+1,1585,22555,2016-01-25,Acute viral rhinopharyngitis,
+1,1586,22523,2016-01-25,Nasopharyngitis,
+0,1588,22535,2016-01-25,Hypertension,
+0,1590,22505,2016-01-26,Annual wellness visit,no concerns
+1,1591,22544,2016-01-26,Acute viral rhinopharyngitis,
+1,1594,22533,2016-01-28,Nasopharyngitis,
+0,1597,22517,2016-02-01,Annual wellness visit,
+1,1598,22530,2016-02-01,Plantar fasciitis,
+1,1601,22542,2016-02-02,Brachial neuritis,
+0,1605,22535,2016-02-08,Hypertension monitoring,
+1,1606,22520,2016-02-08,Gastric reflux,difficulty sleeping
+0,1607,22507,2016-02-09,Diabetes mellitis Type 2 - serum glucose check,
+1,1608,22527,2016-02-09,UTI,
+1,1610,22529,2016-02-09,Sinusitis,
+1,1613,22557,2016-02-11,Hypertension,
+0,1615,22539,2016-02-12,Annual wellness visit,
+0,1618,22530,2016-02-16,Plantar fasciitis follow-up,
+1,1621,22550,2016-02-18,Migraine headache,
+0,1623,22520,2016-02-22,Follow-up - gastric reflux,
+0,1625,22551,2016-02-24,Elevated blood lipids-monitoring meds,
+0,1626,22513,2016-02-24,Follow-up - cast removal,
+0,1628,22557,2016-02-25,Hypertension monitoring,
+0,1630,22547,2016-03-01,Annual wellness visit,
+0,1631,22510,2016-03-01,Seborrheic dermatitis follow-up,
+0,1634,22522,2016-03-03,Allergies - environmental follow-up,sneezing
+0,1635,22558,2016-03-03,COPD management visit,
+1,1638,22560,2016-03-07,Eczema erythematosum,
+0,1640,22557,2016-03-09,Hypertension monitoring,
+1,1642,22540,2016-03-09,Onychocryptosis,
+0,1644,22533,2016-03-11,Annual wellness visit,no concerns
+1,1645,22531,2016-03-14,UTI,
+0,1647,22535,2016-03-18,Hypertension monitoring,
+0,1648,22550,2016-03-18,Migraine headache follow-up,
+0,1650,22560,2016-03-21,Eczema erythematosum follow-up,insomnia
+0,1652,22540,2016-03-23,Onychocryptosis follow-up,
+0,1653,22551,2016-03-23,Elevated blood lipids-monitoring meds,
+0,1659,22531,2016-03-28,UTI follow-up,
+0,1662,22502,2016-03-30,Annual wellness visit,no concerns
+1,1663,22525,2016-04-01,Severe abrasion of left patella,
+1,1665,22518,2016-04-01,Conjunctivitis,
+1,1667,22506,2016-04-01,Fifth Disease,
+1,1670,22509,2016-04-04,Tinea pedis,
+0,1672,22525,2016-04-06,Wound care for patellar abrasion,
+1,1673,22549,2016-04-06,Pertussis,
+0,1675,22507,2016-04-07,Diabetes mellitis Type 2 - serum glucose check,
+0,1679,22557,2016-04-08,Hypertension monitoring,
+1,1680,22536,2016-04-08,Laceration of left eyelid -sutured,assault victim
+0,1682,22518,2016-04-08,Conjunctivitis follow-up,
+0,1683,22506,2016-04-08,Fifth Disease follow-up,
+1,1685,22517,2016-04-11,Idiopathic abdominal pain,
+1,1687,22534,2016-04-12,Joint pain/arthritis,prefers no meds
+0,1688,22529,2016-04-12,Annual wellness visit,no concerns
+1,1690,22521,2016-04-13,Varicella,
+0,1692,22558,2016-04-14,COPD management visit,
+0,1695,22551,2016-04-15,Elevated blood lipids-monitoring meds,
+0,1698,22536,2016-04-15,Removal of sutures from left eyelid,sensitive to light
+0,1700,22509,2016-04-18,Tinea pedis follow-up,
+1,1701,22500,2016-04-20,Migraine,
